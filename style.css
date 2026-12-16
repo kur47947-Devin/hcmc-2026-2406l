@@ -92,10 +92,13 @@ body.store{background:#f7efdd}
 .fv{padding:8px 12px;font-size:14.5px}
 .fv a{color:#a0592c}
 .subs .sub{background:#fbf3e0;border-left:5px solid var(--dc);border-radius:0 10px 10px 0;margin:10px 0;padding:8px 14px}
+.subs .smap{display:inline-block;margin-top:9px;padding:7px 15px;background:var(--dc);color:#fff;border-radius:12px;font-weight:800;font-size:14.5px;text-decoration:none;box-shadow:1px 2px 0 #d8c8a5}
+.subs .smap:active{transform:translate(1px,2px);box-shadow:none}
 .subs h4{margin:4px 0}
 .subs p{margin:4px 0}
 .tips{margin-top:14px;background:#f6e8d8;border:1.5px dashed #b0533c;border-radius:12px;padding:12px 16px;font-size:14.5px;color:#6b3a24}
 .bigbtn{display:block;text-align:center;margin:18px 0 4px;background:var(--dc);color:#fff;text-decoration:none;border-radius:12px;padding:13px;font-size:16px;font-weight:700;box-shadow:2px 3px 0 #d8c8a5}
+.bigbtn.alt{margin-top:10px;background:#0e7c66;box-shadow:2px 3px 0 #b9d8cf}
 .filterbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:8px}
 .fsep{width:1px;height:22px;background:#cbb888;margin:0 4px;flex:none}
 .nav{margin-top:0}
