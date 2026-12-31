@@ -117,3 +117,19 @@ body.store{background:#f7efdd}
 .route-flow .rarr{display:none}
 .route-flow a b{display:inline-block;min-width:46px}
 }
+/* metro page */
+.mvn2{font-weight:600;color:#8a7a5c;font-size:14px}
+.mbody{flex:1;min-width:0}
+.mstation{display:flex;gap:14px;align-items:flex-start;background:#fffdf6;border:1px solid #eadfc7;border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:1px 2px 0 #e7d9b8}
+.mcode{flex:0 0 auto;width:66px;height:66px;border-radius:14px;background:var(--dc);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800}
+.mcode b{font-size:16px}.mcode span{font-size:10.5px;opacity:.85;font-weight:700}
+.mstation h3{margin:0 0 4px;font-size:19px}
+.mstation ul{margin:4px 0 0;padding-left:20px;font-size:14.5px;line-height:1.85}
+.mnote{margin:8px 0 0;font-size:13px;color:#8a5a2b;background:#fbf3e4;border-radius:10px;padding:7px 12px}
+.mfare{flex:0 0 auto;text-align:center;font-weight:800;color:var(--dc);font-size:13px;background:#eef4fb;border-radius:10px;padding:10px 12px;min-width:76px}
+.mlink{display:inline-block;margin-top:10px;padding:6px 14px;background:var(--dc);color:#fff;border-radius:12px;font-size:13.5px;font-weight:700;text-decoration:none}
+a.sp{display:inline-block;margin-left:5px;padding:1px 8px;background:var(--dc);color:#fff;border-radius:10px;font-size:11.5px;text-decoration:none;vertical-align:1px}
+.metrobanner{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 4px;padding:15px 20px;background:linear-gradient(135deg,#2456a6,#0e7c66);color:#fff;border-radius:16px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:2px 3px 0 #cbbfa4}
+.metrobanner em{font-style:normal;font-size:13px;background:#ffffff2e;padding:6px 12px;border-radius:10px;flex:0 0 auto}
+.metrobanner:active{transform:translate(1px,2px);box-shadow:none}
+@media(max-width:640px){.mstation{flex-wrap:wrap}.mcode{width:54px;height:54px}.mcode b{font-size:13.5px}.mfare{order:-1;min-width:0}.mbody{flex-basis:100%}.metrobanner{font-size:15px;padding:13px 15px}}
