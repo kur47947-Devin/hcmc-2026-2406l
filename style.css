@@ -133,3 +133,4 @@ a.sp{display:inline-block;margin-left:5px;padding:1px 8px;background:var(--dc);c
 .metrobanner em{font-style:normal;font-size:13px;background:#ffffff2e;padding:6px 12px;border-radius:10px;flex:0 0 auto}
 .metrobanner:active{transform:translate(1px,2px);box-shadow:none}
 @media(max-width:640px){.mstation{flex-wrap:wrap}.mcode{width:54px;height:54px}.mcode b{font-size:13.5px}.mfare{order:-1;min-width:0}.mbody{flex-basis:100%}.metrobanner{font-size:15px;padding:13px 15px}}
+.metroSec{margin-top:34px;padding-top:4px;border-top:4px solid #2456a6}html{scroll-behavior:smooth}
